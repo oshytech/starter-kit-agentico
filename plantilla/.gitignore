@@ -1,0 +1,15 @@
+# Configuración privada y material de acceso
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Ficheros del editor y del sistema
+.DS_Store
+*.swp
+
+# <entradas-gitignore>
